@@ -547,7 +547,7 @@ recover what the rounding lost.
 - [ ] `python exercise-02-repl-explorer.py` prints `All checks passed.`
 - [ ] No assertion was edited to make the file pass.
 - [ ] Neither `math` nor any third-party package is imported.
-- [ ] The file is committed to Git with a message like `Add Week 1 exercise 2: REPL explorer`.
+- [ ] The file is committed to Git with a message like `exit.
 
 ## Stretch
 
